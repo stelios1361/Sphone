@@ -24,7 +24,7 @@ The contacts page only shows test names, and the Wi-Fi, Bluetooth and battery ic
 - SIM900 GSM shield
 - 240 × 320 colour touchscreen, with an XPT2046 touch controller
 - GPS module
-- MPU6050 motion sensor and APDS-9960 proximity sensor
+- MPU6050 motion sensor and APDS-9930 proximity sensor
 - SD card, vibration motor, buzzer, flashlight, silence switch and power key
 
 ## Pins
