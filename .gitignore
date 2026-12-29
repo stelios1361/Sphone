@@ -1,0 +1,6 @@
+# Build files and Windows leftovers
+build/
+*.exe
+*.o
+Thumbs.db
+desktop.ini
